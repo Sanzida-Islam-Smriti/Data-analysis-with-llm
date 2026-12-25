@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+data/*
+!data/.gitkeep
+!data/sample_dataset.csv
